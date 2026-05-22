@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.studentapp.MainController"
+      spacing="10" style="-fx-padding: 20;">
+
+    <HBox spacing="10">
+            <Button text="Refresh" onAction="#loadStudents"
+                    style="-fx-font-weight: bold;"/>
+            <Button text="ADD STUDENT" onAction="#addStudent"
+                    style="-fx-background-color: #C3DCD8; -fx-text-fill: purple; -fx-font-weight: bold;"/>
+            <Button text="EDIT STUDENT" onAction="#editStudent"
+                    style="-fx-background-color: #C3DCD8; -fx-text-fill: purple; -fx-font-weight: bold;"/>
+            <Button text="DELETE STUDENT" onAction="#deleteStudent"
+                    style="-fx-background-color: #E8A2A2; -fx-text-fill: purple; -fx-font-weight: bold;"/>
+    </HBox>
+
+    <TableView fx:id="studentTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId"     text="ID"     prefWidth="50"/>
+            <TableColumn fx:id="colName"   text="Name"   prefWidth="150"/>
+            <TableColumn fx:id="colAge"    text="Age"    prefWidth="60"/>
+            <TableColumn fx:id="colCourse" text="Course" prefWidth="200"/>
+            <TableColumn fx:id="colEmail"  text="Email"  prefWidth="220"/>
+        </columns>
+    </TableView>
+
+    <Label fx:id="statusLabel" text="Ready."/>
+
+</VBox>
